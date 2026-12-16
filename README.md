@@ -21,3 +21,7 @@ Esta edição usa um endereço local de exemplo. Os recursos de rede dependem de
 ## Contributing · Contribuições
 
 Open an issue with the version, reproduction steps and expected result. Run the build or tests before submitting a pull request. Relate problemas sem dados pessoais, credenciais ou logs privados.
+
+## Related mod · Outro mod
+
+[Zip Pack Index](https://github.com/mforgedesign/modsplus-avisos/tree/zip-pack-index) lives on its own branch. [Download](https://github.com/mforgedesign/modsplus-avisos/releases/tag/zip-pack-index-v1.0.0-community) · [Histórico](https://github.com/mforgedesign/modsplus-avisos/blob/zip-pack-index/HISTORY.md).
